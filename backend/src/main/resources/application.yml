@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: backend
+  ai:
+    model:
+      audio:
+        speech: none
+        transcription: none
+      image: none
+      moderation: none
+      embedding: none
+    openai:
+      base-url: http://localhost:1234/v1
+      api-key: lm-studio
+      chat:
+        model: qwen3.5-4b 
